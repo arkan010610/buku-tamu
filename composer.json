@@ -1,0 +1,12 @@
+{
+    "name": "asus/buku-tamu",
+    "authors": [
+        {
+            "name": "arkanazmi2025-a11y",
+            "email": "arkanazmi2025@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.10"
+    }
+}
